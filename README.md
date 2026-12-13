@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **Questo repo è stato spostato in [valeriocomo/slides](https://github.com/valeriocomo/slides/tree/main/decks/angular-signals-from-zero-to-hero).**
+> Le slide sono online su https://valeriocomo.github.io/slides/angular-signals-from-zero-to-hero/
+
 # Angular Signals from zero to hero
 
 Slides about Angular Signal.
